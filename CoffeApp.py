@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 def Coffe_App():
     name= input("Enter your name here:")
     age= int(input("Enter your age here:"))
@@ -41,3 +42,9 @@ Coffe_App()
 
 
         
+=======
+
+
+
+        
+>>>>>>> 15655875c1aa5d7e0c415c89ea10013b6e708c34
