@@ -36,7 +36,6 @@ def Coffe_App():
         print(f"Thanks for Using Python Coffe App")
 
 
-
 Coffe_App()
 
 
