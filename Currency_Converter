@@ -1,0 +1,34 @@
+def convert_to_inr():
+    print("1. US Dollar (USD)")
+    print("2. Euro (EUR)")
+    print("3. British Pound (GBP)")
+    print("4. UAE Dirham (AED)")
+    print("5. Japanese Yen (JPY)")
+
+    choice = input("Choose currency (1-5): ").strip()
+    amount = float(input("Enter amount: "))
+
+    if amount < 0:
+        print("Amount cannot be negative.")
+        return
+
+    if choice == "1":
+        rate = 92.55  # USD to INR
+        print("INR:", round(amount * rate, 2))
+    elif choice == "2":
+        rate = 100.70  # EUR to INR
+        print("INR:", round(amount * rate, 2))
+    elif choice == "3":
+        rate = 120.90  # GBP to INR
+        print("INR:", round(amount * rate, 2))
+    elif choice == "4":
+        rate = 25.20  # AED to INR
+        print("INR:", round(amount * rate, 2))
+    elif choice == "5":
+        rate = 0.5738  # JPY to INR
+        print("INR:", round(amount * rate, 2))
+    else:
+        print("Invalid choice.")
+
+
+convert_to_inr()
