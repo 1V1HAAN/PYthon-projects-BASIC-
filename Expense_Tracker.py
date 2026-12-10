@@ -1,0 +1,1 @@
+print("Hello! Welcome to Expense Tracker App")
